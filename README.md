@@ -2,7 +2,7 @@
 
 **Student at Vietnam National University - University of Science | Developer | Android Modder | Designer**
 
-Welcome to my GitHub! I am a student at the **Hanoi University of Science (HUS)**. I am passionate about bridging the gap between hardware and software, from system-level Android modifications to building web platforms for student communities.
+Welcome to my GitHub! I am a student at the **VietNam National University - University of Science**. I am passionate about bridging the gap between hardware and software, from system-level Android modifications to building web platforms for student communities.
 
 ### 📊 Profile Stats
 
@@ -22,7 +22,7 @@ Welcome to my GitHub! I am a student at the **Hanoi University of Science (HUS)*
 
 ### 👨‍💻 About Me
 
-- 🎓 Studying at Hanoi University of Science
+- 🎓 Studying at VietNam National University - University of Science.
 - 🚀 **Developer of NEO (New Era Orientation):** Building and maintaining a community platform designed to support students with IT exams and university orientation.
 - 📱 **Android Enthusiast:** Deeply involved in Android system modifications, including ROM porting, bootloader unlocking, and kernel building (working with SukiSu and SUSFS).
 - 💡 **Hackathon & Tech Event Active:** Participated in **GDG DevFest Hanoi** (focusing on Multi-Agent Architecture), Dataflow from Hamic ( VNU-US), Vietnamese Student HackAIthon and GDG on Campus Hackathons.
