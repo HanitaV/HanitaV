@@ -25,7 +25,7 @@ Welcome to my GitHub! I am a student at the **VietNam National University - Univ
 - 🎓 Studying at VietNam National University - University of Science.
 - 🚀 **Developer of NEO (New Era Orientation):** Building and maintaining a community platform designed to support students with IT exams and university orientation.
 - 📱 **Android Enthusiast:** Deeply involved in Android system modifications, including ROM porting, bootloader unlocking, and kernel building (working with SukiSu and SUSFS).
-- 💡 **Hackathon & Tech Event Active:** Participated in **GDG DevFest Hanoi** (focusing on Multi-Agent Architecture), Dataflow from Hamic ( VNU-US), Vietnamese Student HackAIthon and GDG on Campus Hackathons.
+- 💡 **Hackathon & Tech Event Active:** Participated in **GDG DevFest Hanoi** (focusing on Multi-Agent Architecture), Dataflow from Hamic, Vietnamese Student HackAIthon and GDG on Campus Hackathons.
 
 ### 🛠️ Tech Stack & Tools
 
@@ -52,7 +52,7 @@ Welcome to my GitHub! I am a student at the **VietNam National University - Univ
 - PC Hardware Troubleshooting & Optimization
 
 ### 🌱 Currently Working On
-- Developing and polishing the [**NEO Education**](https://neoeducation.me/) and [Triet UTT](https://sgf.id.vn/triet-utt/) web platform.
+- Developing and polishing the [**NEO Education**](https://neoeducation.vn/) and [Triet UTT](https://sgf.id.vn/triet-utt/) web platform.
 - Experimenting with advanced Android kernel builds.
 - Expanding my knowledge in data structures, algorithms, and multi-agent architectures.
 
