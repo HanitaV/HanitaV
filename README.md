@@ -12,6 +12,7 @@ I like understanding how software and hardware work, then building tools that ma
 - 🔍 Interested in reverse engineering, software analysis, and interoperability.
 - 🛠️ Enjoy troubleshooting PC hardware, investigating device compatibility, and connecting software with real devices.
 - 🤝 Have participated in GDG DevFest Hanoi, Dataflow from HAMIC, Vietnamese Student HackAIthon, and GDG on Campus hackathons.
+- A member of Website design team from HAMIC 
 
 ### What I'm exploring
 
