@@ -1,64 +1,66 @@
-# Hi there 👋, I'm HanitaV ! 
+# Hi, I'm HanitaV 👋
 
-**Student at Vietnam National University - University of Science | Developer | Android Modder | Designer**
+**Student at VNU University of Science · Developer · Android & Linux enthusiast**
 
-Welcome to my GitHub! I am a student at the **VietNam National University - University of Science**. I am passionate about bridging the gap between hardware and software, from system-level Android modifications to building web platforms for student communities.
+I like understanding how software and hardware work, then building tools that make them more useful. My interests range from Android internals and desktop utilities to education platforms, scientific computing, and AI-assisted research.
 
-### 📊 Profile Stats
+### About me
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=HanitaV&label=Profile%20Views&style=for-the-badge&color=0e75b6" />
-  <img src="https://img.shields.io/github/followers/HanitaV?style=for-the-badge&logo=github&label=Followers" />
-  <img src="https://img.shields.io/github/repos/HanitaV?style=for-the-badge&logo=github&label=Public%20Repos" />
-  <img src="https://img.shields.io/github/stars/HanitaV/HanitaV?style=for-the-badge&logo=github&label=Stars" />
-  <img src="https://img.shields.io/github/forks/HanitaV/HanitaV?style=for-the-badge&logo=github&label=Forks" />
-  <img src="https://img.shields.io/github/watchers/HanitaV/HanitaV?style=for-the-badge&logo=github&label=Watchers" />
+- 🎓 Studying at Vietnam National University — University of Science.
+- 🌐 Developing **NEO (New Era Orientation)**, a community platform supporting students with IT exams and university orientation.
+- 📱 Exploring Android system modifications, ROM porting, bootloader unlocking, and kernel builds with SukiSu and SUSFS.
+- 🔍 Interested in reverse engineering, software analysis, and interoperability.
+- 🛠️ Enjoy troubleshooting PC hardware, investigating device compatibility, and connecting software with real devices.
+- 🤝 Have participated in GDG DevFest Hanoi, Dataflow from Hamic, Vietnamese Student HackAIthon, and GDG on Campus hackathons.
+
+### What I'm exploring
+
+| Area | Current interests |
+| --- | --- |
+| **Rust & Linux** | Exploring a Linux-compatible alternative to the Tanchjim Windows device-control app and learning what a Rust implementation would involve. |
+| **Software internals** | Static analysis, .NET deobfuscation, native binaries, and understanding how existing applications work. |
+| **AI & developer tools** | MCP integrations, coding agents, and multi-agent architectures for development and learning. |
+| **Scientific computing** | Python, data analysis, machine learning, and GPU acceleration; investigating short-term convective thunderstorm risk around Hanoi–Hai Phong. |
+| **Educational media** | Programmatic 2D explanations of physics, mathematics, and technology, with an interest in efficient NVIDIA GPU rendering. |
+| **Technical writing** | Vietnamese learning materials, LaTeX documents, and clear explanations of scientific and technical topics. |
+
+These are areas I'm learning and investigating; some are early project ideas.
+
+### Projects & community
+
+- [**NEO Education**](https://neoeducation.vn/) — a student community and education platform.
+- [**Triet UTT**](https://sgf.id.vn/triet-utt/) — a philosophy learning web platform.
+
+### Languages & tools
+
+**Development**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="C#" src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="LaTeX" src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
 </p>
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=HanitaV&show_icons=true&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HanitaV&layout=compact&hide_border=true" />
+**Learning & experimenting:** Rust, Java, Linux, CUDA, machine learning, and MCP.
+
+**Systems & hardware:** ADB · Fastboot · Termux · custom ROMs · kernel compilation · PC troubleshooting.
+
+### GitHub activity
+
+<p>
+  <img alt="GitHub followers" src="https://img.shields.io/github/followers/HanitaV?style=flat-square&logo=github&label=Followers" />
 </p>
 
-### 👨‍💻 About Me
-
-- 🎓 Studying at VietNam National University - University of Science.
-- 🚀 **Developer of NEO (New Era Orientation):** Building and maintaining a community platform designed to support students with IT exams and university orientation.
-- 📱 **Android Enthusiast:** Deeply involved in Android system modifications, including ROM porting, bootloader unlocking, and kernel building (working with SukiSu and SUSFS).
-- 💡 **Hackathon & Tech Event Active:** Participated in **GDG DevFest Hanoi** (focusing on Multi-Agent Architecture), Dataflow from Hamic, Vietnamese Student HackAIthon and GDG on Campus Hackathons.
-
-### 🛠️ Tech Stack & Tools
-
-**Languages & Markup**
-<p align="left">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
+<p>
+  <img height="165" alt="HanitaV's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=HanitaV&show_icons=true&hide_border=true" />
+  <img height="165" alt="Languages across public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HanitaV&layout=compact&hide_border=true" />
 </p>
 
-**Web Development**
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+### Get in touch
 
-**System Modding & Hardware**
-- ADB / Termux / Fastboot
-- Custom ROM Porting & Kernel Compilation
-- PC Hardware Troubleshooting & Optimization
-
-### 🌱 Currently Working On
-- Developing and polishing the [**NEO Education**](https://neoeducation.vn/) and [Triet UTT](https://sgf.id.vn/triet-utt/) web platform.
-- Experimenting with advanced Android kernel builds.
-- Expanding my knowledge in data structures, algorithms, and multi-agent architectures.
-
-### 📫 How to Reach Me
-- Email: phonganotheracc@gmail.com
-- Feel free to open an issue in any of my repositories if you want to collaborate on tech projects, Android modding, or hackathons!
-
----
-*“Integrating code, mechanics, and community.”*
+- **Email:** [phonganotheracc@gmail.com](mailto:phonganotheracc@gmail.com)
+- For collaboration on education tools, Linux utilities, Android modding, or research projects, open an issue in the relevant repository.
