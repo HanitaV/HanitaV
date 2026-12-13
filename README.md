@@ -11,7 +11,7 @@ I like understanding how software and hardware work, then building tools that ma
 - 📱 Exploring Android system modifications, ROM porting, bootloader unlocking, and kernel builds with SukiSu and SUSFS.
 - 🔍 Interested in reverse engineering, software analysis, and interoperability.
 - 🛠️ Enjoy troubleshooting PC hardware, investigating device compatibility, and connecting software with real devices.
-- 🤝 Have participated in GDG DevFest Hanoi, Dataflow from Hamic, Vietnamese Student HackAIthon, and GDG on Campus hackathons.
+- 🤝 Have participated in GDG DevFest Hanoi, Dataflow from HAMIC, Vietnamese Student HackAIthon, and GDG on Campus hackathons.
 
 ### What I'm exploring
 
